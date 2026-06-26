@@ -1,0 +1,23 @@
+{
+  "name": "anna-docs",
+  "version": "1.0.0",
+  "description": "Anna App Official Documentation and Website",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "keywords": [
+    "anna",
+    "media-center",
+    "ios",
+    "vitepress"
+  ],
+  "author": "Anna Team",
+  "license": "MIT",
+  "devDependencies": {
+    "vitepress": "^1.2.5",
+    "vue": "^3.4.31"
+  }
+}
