@@ -4,8 +4,8 @@ export default defineConfig({
   title: "Anna App",
   description: "全能云端媒体播放中心 - 您的私人全功能聚合播放管家",
   
-  // 部署到 GitHub Pages 的二级目录名（如果是默认的 username.github.io 则使用 '/'）
-  base: '/',
+  // 部署到 GitHub Pages 的二级目录名
+  base: '/Annamd/',
 
   head: [
     ['link', { rel: 'icon', href: '/logo.png' }]
