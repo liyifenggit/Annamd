@@ -14,6 +14,7 @@
 
 ### 2. 手动导入（传统方式）
 * **常规视频源/影视订阅源**：进入 `设置` -> `管理数据源` -> `影视订阅源` -> `从 URL 导入`。
+* **MD5 模块源**：进入 `设置` -> `模块管理` -> `MD源模块` -> `粘贴并解析`。
 * **M3U 直播源**：进入 `设置` -> `管理数据源` -> `影视订阅源` -> `手动添加新源 API` -> 源类型选 **`m3u订阅`**，输入配置网址和别名，点击测试并保存。
 
 ---
@@ -48,6 +49,20 @@ https://raw.githubusercontent.com/Jsnzkpg/stymei/Jsnzkpg/index.js
 
 ```text
 https://apidanaizi.com/api.php/provide/vod/?ac=list
+```
+
+---
+
+## 🔒 MD5 模块源推荐 (MD5 Sources)
+
+以下为 MD5 扩展模块源，拷贝链接直接在 MD 源模块内粘贴解析：
+
+```text
+https://raw.githubusercontent.com/Jsnzkpg/stymei/Jsnzkpg/index.js.md5
+```
+
+```text
+https://9280.kstore.vip/cat/index.js.md5
 ```
 
 ---
