@@ -17,6 +17,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '说明书', link: '/guide/getting-started' },
+      { text: '视频源推荐', link: '/guide/sources' },
       { text: '常见问题', link: '/guide/faq' }
     ],
 
@@ -26,6 +27,7 @@ export default defineConfig({
         items: [
           { text: '快速上手', link: '/guide/getting-started' },
           { text: '功能详解', link: '/guide/features' },
+          { text: '视频源推荐', link: '/guide/sources' },
           { text: '隐私与安全备份', link: '/guide/privacy' },
           { text: '常见问题 (FAQ)', link: '/guide/faq' }
         ]
